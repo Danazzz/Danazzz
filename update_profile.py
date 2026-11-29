@@ -235,7 +235,7 @@ def info_lines(s):
         kv("OS", "macOS"),
         kv("Uptime", f"{y} years, {m} months, {d} days"),
         kv("Host", "The Prime Group"),
-        kv("Kernel", "IT Consultant"),
+        kv("Kernel", "Product Engineer"),
         kv("IDE", "Claude Code, Codex"),
         [],
         kv("Languages.Programming", "PHP, JavaScript, Python"),
