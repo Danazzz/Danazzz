@@ -244,7 +244,7 @@ def info_lines(s):
         [],
         rule("Currently"),
         kv("Building", "Pantau, Arus"),
-        kv("Learning", "Cyber Security"),
+        kv("Learning", "Agentic AI & Cyber Security"),
         kv("Playing", "Zelda: Ocarina of Time"),
         [],
         rule("GitHub Stats"),
