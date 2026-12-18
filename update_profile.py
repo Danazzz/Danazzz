@@ -243,7 +243,7 @@ def info_lines(s):
         kv("Hobbies", "Learning new things, gaming"),
         [],
         rule("Currently"),
-        kv("Building", "Pantau, Arus"),
+        kv("Building", "Kilas, Arus"),
         kv("Learning", "Agentic AI & Cyber Security"),
         kv("Playing", "Zelda: Ocarina of Time"),
         [],
